@@ -9,7 +9,7 @@ Our main Products
 *muffins  
 *Egg Fries or burgies.  
 
-****not cancel orders once placed.
+****Do not cancel orders once placed.
 ****no COD.
 ****Extra charge for birthday cakes and celebrations at mid nights.
 
