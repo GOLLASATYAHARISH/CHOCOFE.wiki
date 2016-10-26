@@ -4,13 +4,13 @@
 This project is related to e-commerce website with full stack .My project is similar to KfC ,MC DONALS ETC.
 We cook for people health and taste,..>  
 Our main Products
-*Omelets with much varieties.
-*pureEGG cakes with many flavours.
-*muffins
-*Egg Fries or burgies.
+*Omelets with much varieties.  
+*pureEGG cakes with many flavours. 
+*muffins  
+*Egg Fries or burgies.  
 
 ****not cancel orders once placed.
-****no COD
+****no COD.
 ****Extra charge for birthday cakes and celebrations at mid nights.
 
  [GitHub](https://github.com/GOLLASATYAHARISH)
